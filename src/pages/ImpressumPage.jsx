@@ -34,6 +34,14 @@ export default function ImpressumPage() {
             </div>
 
             <div>
+              <h2 className="text-xl font-semibold text-slate-900 mb-3">Umsatzsteuer</h2>
+              {/* Pflichtangabe nach § 5 Abs. 1 Nr. 6 DDG, seit die GbR eine USt-IdNr. hat
+                  (Bescheid des Bundeszentralamts für Steuern, Dezember 2026). Dieselbe Zeile
+                  steht im App-Impressum (assets/legal/impressum.md) – bei Änderung beide. */}
+              <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: DE466845262</p>
+            </div>
+
+            <div>
               <h2 className="text-xl font-semibold text-slate-900 mb-3">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
               <p>Laurens Samberg<br />Köhlerstraße 90<br />01640 Coswig</p>
             </div>
