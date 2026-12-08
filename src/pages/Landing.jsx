@@ -34,9 +34,9 @@ function Hero() {
               style={{ animationDelay: '0s' }}
             />
 
-            <h1 className="hero-animate text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight mb-6" style={{ animationDelay: '0.3s' }}>
-              KI für die Schule, bei der die Lehrkraft{' '}
-              <span className="marker-green">den Überblick behält</span>.
+            <h1 className="hero-animate text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight mb-6" style={{ animationDelay: '0.3s' }}>
+              Wir modernisieren{' '}
+              <span className="marker-green">das Lernen</span>.
             </h1>
 
             <p className="hero-animate text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-xl mx-auto lg:mx-0" style={{ animationDelay: '0.45s' }}>
