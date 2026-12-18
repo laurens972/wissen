@@ -66,13 +66,6 @@ export const CATEGORIES = [
         storage: 'wissn_consent (localStorage)',
         duration: '6 Monate',
       },
-      {
-        name: 'Anmelde-Sitzung',
-        provider: 'Supabase',
-        purpose: 'Hält dich nach dem Login eingeloggt. Entsteht erst, wenn du dich anmeldest.',
-        storage: 'sb-*-auth-token (localStorage)',
-        duration: 'bis zum Logout',
-      },
     ],
   },
   {
