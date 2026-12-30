@@ -110,9 +110,9 @@ export function Footer() {
           <div className="md:col-span-2">
             <WissnLogo size={36} />
             <p className="text-slate-400 mt-4 max-w-sm leading-relaxed text-sm">
-              Die KI-Lernplattform für Schulen. Schülerinnen und Schüler
-              lernen mit dem Material aus dem Unterricht, Lehrkräfte behalten
-              den Überblick.
+              KI für die Schule, die Fragen stellt statt Antworten zu liefern.
+              Schülerinnen und Schüler lernen mit dem Material aus dem
+              Unterricht, Lehrkräfte behalten den Überblick.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <AppStoreBadge className="h-11" />

@@ -7,14 +7,14 @@ const team = [
     photo: '/team/laurens-samberg.png',
     name: 'Laurens Samberg',
     role: 'Co-Founder & CTO',
-    bio: '18 Jahre, Schüler am BSZ Meißen mit Leistungskurs Informations- und Kommunikationstechnik. Fundierte Programmiererfahrung durch eigene Softwareprojekte sowie Einblicke in SAP-Systeme und IT-Infrastrukturen öffentlicher Verwaltungen am Landratsamt Meißen. Aktiv im YFN Chapter Sachsen. Verantwortlich für die technische Entwicklung der Plattform.',
+    bio: '19 Jahre, Schüler am BSZ Meißen mit Leistungskurs Informations- und Kommunikationstechnik. Fundierte Programmiererfahrung durch eigene Softwareprojekte sowie Einblicke in SAP-Systeme und IT-Infrastrukturen öffentlicher Verwaltungen am Landratsamt Meißen. Aktiv im YFN Chapter Sachsen. Verantwortlich für die technische Entwicklung der Plattform.',
     linkedin: 'https://linkedin.com/in/laurens-jacob-samberg-2bb464373',
   },
   {
     photo: '/team/felix-maurer.png',
     name: 'Felix Maurer',
     role: 'Co-Founder & CEO',
-    bio: '18 Jahre, Schüler am BSZ Meißen mit Leistungskurs Informations- und Kommunikationstechnik. Erfahrung im Social-Media-Management und ein großes Netzwerk durch sportliches und soziales Engagement. Aktiv im YFN Chapter Sachsen. Verantwortlich für Marketing und Community.',
+    bio: '19 Jahre, Schüler am BSZ Meißen mit Leistungskurs Informations- und Kommunikationstechnik. Erfahrung im Social-Media-Management und ein großes Netzwerk durch sportliches und soziales Engagement. Aktiv im YFN Chapter Sachsen. Verantwortlich für Marketing und Community.',
     linkedin: 'https://linkedin.com/in/felix-maurer-431562373',
   },
   {
@@ -51,8 +51,8 @@ export default function AboutPage() {
             <Reveal direction="up" delay={200}>
               <p className="text-lg sm:text-xl text-slate-500 leading-relaxed max-w-2xl mx-auto">
                 Wir begleiten Schulen auf dem Weg vom Frontalunterricht zu freien Lernformen,
-                mit KI-Werkzeugen für Lernen und Lernanalyse, die im Schulalltag wirklich ankommen. Wir entwickeln
-                sie gemeinsam mit unserer Partnerschule, der Evangelischen Schule Coswig, und weiteren Pilotschulen.
+                mit KI-Werkzeugen für Lernen und Lernanalyse, die im Schulalltag wirklich ankommen. Wir stehen
+                im engen Austausch mit der Evangelischen Schule Coswig.
               </p>
             </Reveal>
           </div>

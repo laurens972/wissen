@@ -95,7 +95,7 @@ function TrustBar() {
             </Reveal>
           ))}
         </ul>
-        {/* Partnerschule: öffentlich genannt wird nur, wer zugestimmt hat. */}
+        {/* Schule im Austausch: öffentlich genannt wird nur, wer zugestimmt hat. */}
         <Reveal direction="up" className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 text-center sm:text-left">
           <img
             src="/partner/evangelische-schule-coswig.jpg"
@@ -104,9 +104,7 @@ function TrustBar() {
             loading="lazy"
           />
           <p className="text-base text-slate-600 leading-relaxed max-w-md">
-            <span className="block text-xs uppercase tracking-widest text-wissn-green font-semibold mb-1">Partnerschule</span>
-            Wir entwickeln Wissn im Schulalltag weiter, gemeinsam mit der
-            Evangelischen Schule Coswig.
+            Wir stehen im engen Austausch mit der Evangelischen Schule Coswig.
           </p>
         </Reveal>
       </div>
@@ -342,8 +340,7 @@ function ProductShowcase() {
             So sieht Wissn in Aktion aus
           </h2>
           <p className="text-lg text-slate-500 leading-relaxed">
-            Im Einsatz an unserer Partnerschule, der Evangelischen Schule
-            Coswig, und an weiteren Pilotschulen.
+            Im Einsatz an unseren Pilotschulen.
           </p>
           <div className="mt-6 flex flex-wrap justify-center items-center gap-3">
             <AppStoreBadge />
